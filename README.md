@@ -79,10 +79,11 @@ This container packages and redistributes Ptolemy II.
 👉 See the upstream license for full details:
 https://github.com/icyphy/ptII/blob/master/copyright.txt
 
-⸻
+---
 
-🧾 Container / Wrapper Code
+## 🧾 Container / Wrapper Code
 
 The Dockerfile and scripts in this repository are provided under:
 
 * MIT License
+
